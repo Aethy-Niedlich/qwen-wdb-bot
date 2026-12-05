@@ -1,0 +1,20 @@
+# Vendored proprietary engine (fetched at setup, never committed)
+engine/vendor/
+# Runtime data + models
+data/*.bin
+data/processed/
+models/*.pt
+models/*.zip
+models/selfplay_pool/
+runs/
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Live build output is committed (dist), source maps are not
+live/dist/*.map
+# OS / editor
+.DS_Store
+*.log

@@ -1,0 +1,20 @@
+{
+  "name": "qwen-wdb-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Qwen solo WDB bot: contract-first headless BC->PPO with a watchdogged live userscript. Private/practice rooms only.",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "fetch-engine": "node scripts/fetch_engine.mjs",
+    "import": "node scripts/import_data.mjs",
+    "gates": "node gates/run_all.mjs",
+    "gate:parity": "node gates/gate_parity.mjs",
+    "gate:null": "node gates/gate_null_agent.mjs",
+    "gate:determinism": "node gates/gate_determinism.mjs",
+    "gate:throughput": "node gates/gate_throughput.mjs",
+    "build-live": "node live/build.mjs",
+    "test": "node --test tests/"
+  },
+  "license": "MIT"
+}

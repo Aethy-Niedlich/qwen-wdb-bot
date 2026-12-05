@@ -1,0 +1,7 @@
+# Qwen-WDB-Bot Python deps. Target: Python 3.11, Kaggle/Colab.
+# torch is preinstalled on Kaggle/Colab; pin only if you need reproducibility.
+numpy>=1.26
+torch>=2.2
+# Optional (only if you want SB3-style logging); the core pipeline does NOT require these.
+# gymnasium>=0.29
+# stable-baselines3>=2.3
